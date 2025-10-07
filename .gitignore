@@ -1,0 +1,7 @@
+.env
+.venv
+*.mp3
+*.txt
+__pycache__
+
+constants.py
